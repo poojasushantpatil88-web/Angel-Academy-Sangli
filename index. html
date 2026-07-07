@@ -1,0 +1,110 @@
+Create a modern, responsive academy website using only a single HTML file. Include all CSS inside a <style> tag and all JavaScript inside a <script> tag. Do not create separate CSS or JS files.
+
+Website Title:
+Bright Future Academy
+
+Design Requirements:
+- Clean, modern, professional educational theme
+- Blue and white color scheme with subtle gradients
+- Fully responsive for desktop, tablet, and mobile
+- Smooth scrolling navigation
+- Attractive animations and hover effects
+- Rounded cards and buttons with soft shadows
+- Use Google Fonts (Poppins)
+
+Navigation Bar:
+- Fixed navigation bar at the top
+- Academy logo/icon
+- Academy Name: Bright Future Academy
+- Navigation links:
+  - Home
+  - About
+  - Classes
+  - Contact
+- Mobile hamburger menu
+
+Hero Section (Home):
+- Large academy title
+- Subtitle:
+  "Empowering Students for a Brighter Tomorrow"
+- Short description about quality education
+- One "Enroll Now" button
+- One "Learn More" button
+- Include a large academy building image from a free online image source.
+
+About Section:
+Heading: About Our Academy
+
+Information:
+Bright Future Academy is dedicated to providing quality education through experienced teachers, modern classrooms, practical learning, and student-centered teaching methods. We focus on academic excellence, creativity, discipline, leadership, and overall personality development.
+
+Display:
+- Academy image
+- Mission card
+- Vision card
+- Core Values card
+
+Classes Section:
+Heading: Our Classes
+
+Create six responsive cards:
+
+1. Mathematics
+2. Science
+3. English
+4. Computer Science
+5. Commerce
+6. Competitive Exam Preparation
+
+Each card should include:
+- Relevant icon
+- Short description
+- "Learn More" button
+
+Contact Section:
+Heading: Contact Us
+
+Display:
+Academy Name:
+Bright Future Academy
+
+Address:
+123 Education Street,
+Knowledge City,
+India
+
+Phone:
++91 98765 43210
+
+Email:
+info@brightfutureacademy.com
+
+Include:
+- Contact form with:
+  - Name
+  - Email
+  - Phone
+  - Message
+  - Submit button
+
+Footer:
+Include:
+- Academy logo
+- Academy name
+- Quick links
+- Contact information
+- Copyright:
+© 2026 Bright Future Academy. All Rights Reserved.
+
+Extra Features:
+- Smooth scrolling
+- Scroll-to-top button
+- Fade-in animations
+- Hover effects on buttons and cards
+- Responsive layout using Flexbox and CSS Grid
+- Font Awesome icons
+- Attractive section spacing
+- High-quality placeholder academy image from Unsplash or another free image source
+- Semantic HTML5 elements
+- Well-commented code
+- Everything must be contained in a single HTML file with embedded CSS and JavaScript.
